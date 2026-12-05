@@ -13,12 +13,7 @@ sudo apt update
 sudo apt install -y build-essential git curl ca-certificates bzip2 zlib1g-dev python3-venv unzip util-linux
 ```
 
-Extract the package and enter the project directory:
-
-```bash
-unzip CSI5137_Lero_Linux.zip
-cd CSI5137_Lero_Linux
-```
+Extract the package and enter the project directory
 
 For a new installation, run setup once as your regular user. It downloads Lero, builds PostgreSQL, installs the Python packages, and imports the STATS database into the project workspace at `~/csi5137-lero-work`. If this workspace is already configured, skip this command.
 
